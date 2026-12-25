@@ -1,0 +1,15 @@
+Here,
+
+Several Java files are still skeletons containing instructions in comments rather than completed Java implementations.
+
+For example:
+- ProductController
+- InventoryController
+- StoreController
+- ReviewController
+- OrderService
+- Repository interfaces
+- Several entity classes
+Also, application.properties currently does not contain MySQL or MongoDB connection configurations.
+
+Therefore, this document describes the intended architecture and business functionality, not a claim that every feature is already operational.

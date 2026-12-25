@@ -1,0 +1,10 @@
+Project name: Inventory Management System
+
+Main purpose: Manage products, multiple retail stores, store-specific inventory, customer orders, and product reviews.
+Main features
+1. Product management – add, update, search, filter, and delete products.
+2. Store management – create stores and validate store IDs.
+3. Inventory management – track product stock separately for each store.
+4. Order management – place orders containing multiple products.
+5. Customer management – maintain customer information.
+6. Review management – store and retrieve product reviews.

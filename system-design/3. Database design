@@ -1,0 +1,28 @@
+The project uses two databases.
+MySQL table	Purpose
+Product	Product catalog
+Store	Store information
+Inventory	Stock per store
+Customer	Customer details
+OrderDetails	Order header
+OrderItem	Individual purchased products
+MongoDB collection:
+
+- reviews – customer ratings and comments associated with products and stores.
+Database relationship diagram
+       CUSTOMER
+          |
+          | 1:M
+          |
+     ORDER_DETAILS -------- STORE
+          |
+          | 1:M
+          |
+       ORDER_ITEM
+          |
+          | M:1
+          |
+        PRODUCT
+          |
+          | 1:M
+          |

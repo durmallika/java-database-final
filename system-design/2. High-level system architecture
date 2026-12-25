@@ -1,0 +1,44 @@
+Frontend – HTML, CSS, JavaScript
+
+Product pages · Store pages · Inventory · Orders · Reviews
+
+HTTP / REST API · JSON
+
+Backend – Java 17 / Spring Boot 3.4.3
+ProductController
+
+
+StoreController
+
+
+InventoryController
+
+
+ReviewController
+
+
+
+Service Layer
+
+OrderService · ServiceClass
+
+Repository Layer
+
+Spring Data JPA · Spring Data MongoDB
+
+MySQL
+
+Products, stores, inventory, customers, orders, order items
+
+
+MongoDB
+
+Product and store reviews
+
+
+system-architecture.png
+
+
+Architecture pattern: Layered monolithic architecture with REST APIs and two database technologies.
+
+This is not a microservices architecture. The Spring Boot application manages the business functionality in one backend application.

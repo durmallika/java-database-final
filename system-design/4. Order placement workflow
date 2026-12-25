@@ -1,0 +1,12 @@
+This is the most important business workflow in the project.
+1. Validate the store ID.
+2. Receive customer information.
+3. Receive the list of purchased products.
+4. Check product availability.
+5. Validate requested quantities against stock.
+6. Create or retrieve customer information.
+7. Create the order record.
+8. Save individual order items.
+9. Reduce inventory stock.
+10. Return order confirmation.
+Important design consideration: Order creation and inventory updates should happen in a single MySQL transaction to prevent incomplete orders or incorrect stock levels.
